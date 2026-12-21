@@ -155,7 +155,7 @@ Need an independent audit of your agent delegation chain? We provide:
 - **Tamper-evident receipts** — every verified invocation produces a signed audit record suitable for compliance and incident response.
 - **CCS-aligned methodology** — maps to cryptographic evidence requirements in AI agent governance frameworks, so your audit remains valid as standards converge.
 
-Starting at **¥30,000 / ~$4,200**. Deliverables: full delegation-chain map, findings report with severity-rated gaps, reproducible test vectors, and a signed CCS conformance certificate.
+Engagement scope and pricing are provided on request. Deliverables: full delegation-chain map, findings report with severity-rated gaps, reproducible test vectors, and a signed CCS conformance certificate.
 
 → [Request an audit](https://audit.correctover.com)
 
